@@ -15,8 +15,8 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         
         <!-- SonarQube Configuration -->
-        <sonar.projectKey>sonar-maven-jenkins</sonar.projectKey>
-        <sonar.projectName>sonar-maven-jenkins</sonar.projectName>
+        <sonar.projectKey>sonar-jenkins-new</sonar.projectKey>
+        <sonar.projectName>sonar-jenkins-new</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
