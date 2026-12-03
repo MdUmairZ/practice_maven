@@ -23,6 +23,9 @@ public class App {
         else if (average >= 80) {
             return "B";
         } 
+        else if (average >= 80) {
+            return "B";
+        } 
         else if (average >= 70) {
             return "C";
         } 
